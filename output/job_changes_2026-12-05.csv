@@ -1,0 +1,4 @@
+﻿change_type,company_number,company_name,job_title,job_location,salary_min,salary_max,posted_date,date_detected,company_type,monitoring_status
+Disappeared,0000037808,MetLife,METx Global Technology Intern,"Grand Central, Manhattan",76768.05,76768.05,2026-10-04,2026-12-05,Carrier,active
+Disappeared - Short-lived,0000011544,W.R. Berkley Corporation,Risk Management Consultant,"Grand Central, Manhattan",195654.55,195654.55,2026-11-25,2026-12-05,Carrier,active
+New Posting,0002000208,Kepler Group Ltd,"Associate Director, Data Strategy & Analytics","New York City, New York",125000,130000,2026-12-04,2026-12-05,MGA/Broker,active
