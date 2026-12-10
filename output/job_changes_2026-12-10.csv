@@ -1,0 +1,5 @@
+﻿change_type,company_number,company_name,job_title,job_location,salary_min,salary_max,posted_date,date_detected,company_type,monitoring_status
+Disappeared,0000005272,AIG (American International Group),Senior Marine Complex Claims Adjuster,"Jersey City, Hudson County",95000.0,120000.0,2026-10-22,2026-12-10,Carrier,active
+Disappeared,0000896159,Chubb Limited,"Associate, Global Transformation Programs","Jersey City, Hudson County",136800.0,199200.0,2026-08-18,2026-12-10,Carrier,active
+Disappeared,0000011544,W.R. Berkley Corporation,Property General Adjuster,"Grand Central, Manhattan",117049.92,117049.92,2026-10-20,2026-12-10,Carrier,active
+New Posting,0002000208,Kepler Group Ltd,"Director, Data Strategy & Analytics","New York City, New York",140000,160000,2026-11-25,2026-12-10,MGA/Broker,active
