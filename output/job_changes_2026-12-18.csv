@@ -1,0 +1,7 @@
+﻿change_type,company_number,company_name,job_title,job_location,salary_min,salary_max,posted_date,date_detected,company_type,monitoring_status
+New Posting,0000005272,AIG (American International Group),Senior Marine Complex Claims Adjuster,"Jersey City, Hudson County",95000,120000,2026-10-22,2026-12-18,Carrier,active
+New Posting,0000896159,Chubb Limited,"AVP, Global Transformation Programs Lead","Jersey City, Hudson County",136800,199200,2026-08-18,2026-12-18,Carrier,active
+Disappeared,0000037808,MetLife,Technology Strategy & Portfolio Leader,"Grand Central, Manhattan",238267.5,238267.5,2026-10-26,2026-12-18,Carrier,active
+New Posting,0002000208,Kepler Group Ltd,"Manager, Strategy","New York City, New York",90000,110000,2026-12-17,2026-12-18,MGA/Broker,active
+New Posting,0002000208,Kepler Group Ltd,"Director, Data Strategy & Analytics","New York City, New York",140000,160000,2026-11-25,2026-12-18,MGA/Broker,active
+New Posting,0002000208,Kepler Group Ltd,Marketing Director,"New York City, New York",147000,170000,2026-12-18,2026-12-18,MGA/Broker,active
