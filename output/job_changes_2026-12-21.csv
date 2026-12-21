@@ -1,0 +1,7 @@
+﻿change_type,company_number,company_name,job_title,job_location,salary_min,salary_max,posted_date,date_detected,company_type,monitoring_status
+Disappeared,0000005272,AIG (American International Group),Senior Marine Complex Claims Adjuster,"Jersey City, Hudson County",95000.0,120000.0,2026-10-22,2026-12-21,Carrier,active
+New Posting,0000896159,Chubb Limited,Senior Data Engineer,"Chelsea and Clinton, Manhattan",250105.45,250105.45,2026-12-20,2026-12-21,Carrier,active
+Disappeared,0000896159,Chubb Limited,"Associate, Global Transformation Programs","Jersey City, Hudson County",136800.0,199200.0,2026-08-18,2026-12-21,Carrier,active
+Disappeared - Short-lived,0000896159,Chubb Limited,Senior Claim Specialist-Market Property,"Chelsea and Clinton, Manhattan",129231.24,129231.24,2026-12-12,2026-12-21,Carrier,active
+New Posting,0000037808,MetLife,Technology Strategy & Portfolio Leader,"Grand Central, Manhattan",238267.5,238267.5,2026-10-26,2026-12-21,Carrier,active
+Disappeared - Short-lived,0002000208,Kepler Group Ltd,"Director, Data Strategy & Analytics","New York City, New York",140000.0,160000.0,2026-11-25,2026-12-21,MGA/Broker,active
